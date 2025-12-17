@@ -1,0 +1,5 @@
+{
+  "name": "AsyncSync",
+  "description": "An asynchronous standup tool for distributed teams with AI-powered daily summaries and blocker detection.",
+  "requestFramePermissions": []
+}
